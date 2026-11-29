@@ -6,7 +6,7 @@
 <h2>Halloloid</h2>
 
 <p>
-  <strong>ML Systems | Backend | Distributed Systems</strong>
+  <strong>ML Systems | Blockchain | Backend | Distributed Systems</strong>
   <br>
   <em>Building the systems that run behind the scenes.</em>
 </p>
